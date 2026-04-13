@@ -1,0 +1,212 @@
+{
+  "generated_at": "2026-04-12T11:17:34.760030Z",
+  "summary": {
+    "total_rows_received": 12,
+    "valid_rows": 10,
+    "rejected_rows": 2,
+    "students_tracked": 3,
+    "subjects_present": [
+      "Math",
+      "Physics"
+    ],
+    "incorrect_submissions_analyzed": 5,
+    "prompt_strategy": "zero_shot",
+    "analysis_source_breakdown": {
+      "mock": 5
+    }
+  },
+  "class_concept_overview": [
+    {
+      "subject": "Math",
+      "concept": "Fractions",
+      "average_mastery_score": 52.0,
+      "students_tracked": 3,
+      "students_needing_support": [
+        "S001",
+        "S002"
+      ],
+      "common_misconceptions": [
+        {
+          "label": "Adds numerators and denominators directly",
+          "severity": "high",
+          "explanation": "The response suggests the student combined both parts of the fractions instead of finding a common denominator.",
+          "teacher_action": "Re-teach common denominators with a visual model and have the student rename fractions before adding.",
+          "student_count": 2
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "concept": "Kinematics",
+      "average_mastery_score": 72.04,
+      "students_tracked": 3,
+      "students_needing_support": [
+        "S001"
+      ],
+      "common_misconceptions": [
+        {
+          "label": "Uses multiplication instead of division for speed",
+          "severity": "high",
+          "explanation": "The student likely multiplied distance by time instead of dividing distance by time.",
+          "teacher_action": "Contrast two speed examples and have the student identify why the quantity should get smaller when time increases.",
+          "student_count": 1
+        },
+        {
+          "label": "Treats at as a simple addition term",
+          "severity": "medium",
+          "explanation": "The response suggests the student added u, a, and t directly instead of multiplying acceleration by time first.",
+          "teacher_action": "Model substitution one symbol at a time and circle the multiplication inside at before computing the final sum.",
+          "student_count": 1
+        }
+      ]
+    }
+  ],
+  "students": [
+    {
+      "student_id": "S001",
+      "concepts": [
+        {
+          "subject": "Math",
+          "concept": "Fractions",
+          "mastery_score": 56.01,
+          "total_attempts": 2,
+          "correct_attempts": 1,
+          "incorrect_attempts": 1,
+          "trend_summary": "Improving recently; the latest attempts are stronger than earlier ones.",
+          "identified_misconceptions": [
+            {
+              "label": "Adds numerators and denominators directly",
+              "severity": "high",
+              "explanation": "The response suggests the student combined both parts of the fractions instead of finding a common denominator.",
+              "teacher_action": "Re-teach common denominators with a visual model and have the student rename fractions before adding."
+            }
+          ],
+          "latest_activity": "2026-04-08T10:15:00Z"
+        },
+        {
+          "subject": "Physics",
+          "concept": "Kinematics",
+          "mastery_score": 56.02,
+          "total_attempts": 2,
+          "correct_attempts": 1,
+          "incorrect_attempts": 1,
+          "trend_summary": "Improving recently; the latest attempts are stronger than earlier ones.",
+          "identified_misconceptions": [
+            {
+              "label": "Uses multiplication instead of division for speed",
+              "severity": "high",
+              "explanation": "The student likely multiplied distance by time instead of dividing distance by time.",
+              "teacher_action": "Contrast two speed examples and have the student identify why the quantity should get smaller when time increases."
+            }
+          ],
+          "latest_activity": "2026-04-09T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "student_id": "S002",
+      "concepts": [
+        {
+          "subject": "Math",
+          "concept": "Fractions",
+          "mastery_score": 0.0,
+          "total_attempts": 2,
+          "correct_attempts": 0,
+          "incorrect_attempts": 2,
+          "trend_summary": "Persistent misconception pattern with no successful recovery yet.",
+          "identified_misconceptions": [
+            {
+              "label": "Adds numerators and denominators directly",
+              "severity": "high",
+              "explanation": "The response suggests the student combined both parts of the fractions instead of finding a common denominator.",
+              "teacher_action": "Re-teach common denominators with a visual model and have the student rename fractions before adding."
+            }
+          ],
+          "latest_activity": "2026-04-10T11:00:00Z"
+        },
+        {
+          "subject": "Physics",
+          "concept": "Kinematics",
+          "mastery_score": 100.0,
+          "total_attempts": 1,
+          "correct_attempts": 1,
+          "incorrect_attempts": 0,
+          "trend_summary": "Single data point; trend is not established yet.",
+          "identified_misconceptions": [],
+          "latest_activity": "2026-04-04T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "student_id": "S003",
+      "concepts": [
+        {
+          "subject": "Math",
+          "concept": "Fractions",
+          "mastery_score": 100.0,
+          "total_attempts": 1,
+          "correct_attempts": 1,
+          "incorrect_attempts": 0,
+          "trend_summary": "Single data point; trend is not established yet.",
+          "identified_misconceptions": [],
+          "latest_activity": "2026-04-06T14:00:00Z"
+        },
+        {
+          "subject": "Physics",
+          "concept": "Kinematics",
+          "mastery_score": 60.11,
+          "total_attempts": 2,
+          "correct_attempts": 1,
+          "incorrect_attempts": 1,
+          "trend_summary": "Improving recently; the latest attempts are stronger than earlier ones.",
+          "identified_misconceptions": [
+            {
+              "label": "Treats at as a simple addition term",
+              "severity": "medium",
+              "explanation": "The response suggests the student added u, a, and t directly instead of multiplying acceleration by time first.",
+              "teacher_action": "Model substitution one symbol at a time and circle the multiplication inside at before computing the final sum."
+            }
+          ],
+          "latest_activity": "2026-04-11T13:45:00Z"
+        }
+      ]
+    }
+  ],
+  "rejected_rows": [
+    {
+      "row_index": 10,
+      "reasons": [
+        "missing or empty student_id",
+        "missing or empty question_text"
+      ],
+      "record": {
+        "student_id": "",
+        "subject": "Math",
+        "concept": "Fractions",
+        "question_text": "",
+        "correct_answer": "5/6",
+        "student_answer": "1/11",
+        "is_correct": false,
+        "timestamp": "2026-04-07T08:00:00Z"
+      }
+    },
+    {
+      "row_index": 11,
+      "reasons": [
+        "missing or empty concept",
+        "invalid is_correct value",
+        "invalid timestamp"
+      ],
+      "record": {
+        "student_id": "S004",
+        "subject": "Physics",
+        "concept": null,
+        "question_text": "A ball travels 10 m in 2 s. What is the speed?",
+        "correct_answer": "5 m/s",
+        "student_answer": "sometimes",
+        "is_correct": "sometimes",
+        "timestamp": "not-a-timestamp"
+      }
+    }
+  ]
+}

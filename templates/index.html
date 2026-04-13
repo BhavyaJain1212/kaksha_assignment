@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Misconception Analyzer Pipeline</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <p class="eyebrow">AI Tutor Data Pipeline</p>
+        <h1>Misconception Analyzer</h1>
+        <p class="subtitle">
+          Run the pipeline against the sample log file and inspect the latest teacher-facing JSON report.
+        </p>
+        <div class="controls">
+          <label for="promptStrategy">Prompt strategy</label>
+          <select id="promptStrategy">
+            <option value="few_shot" selected>Few-shot</option>
+            <option value="zero_shot">Zero-shot</option>
+          </select>
+          <label class="checkbox">
+            <input type="checkbox" id="forceMock">
+            <span>Force mock fallback</span>
+          </label>
+          <button id="runButton" type="button">Run Pipeline</button>
+          <button id="loadButton" type="button" class="secondary">Load Latest Report</button>
+        </div>
+        <p id="status" class="status">Ready.</p>
+      </section>
+
+      <section class="report-card">
+        <div class="card-header">
+          <h2>Teacher Report</h2>
+          <span class="hint">Latest JSON output</span>
+        </div>
+        <pre id="reportOutput">No report loaded yet.</pre>
+      </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+  </body>
+  </html>
+
